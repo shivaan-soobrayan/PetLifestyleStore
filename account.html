@@ -1,0 +1,295 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Account | PAWORA</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    .account-page {
+      max-width: 1050px;
+      margin: 70px auto;
+      padding: 25px;
+    }
+
+    .account-heading {
+      text-align: center;
+      margin-bottom: 45px;
+    }
+
+    .account-heading p {
+      color: #b08a49;
+      font-weight: 700;
+      letter-spacing: 3px;
+      font-size: 12px;
+    }
+
+    .account-heading h1 {
+      font-family: "Playfair Display", serif;
+      font-size: 42px;
+      color: #183d32;
+      margin: 12px 0;
+    }
+
+    .account-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 35px;
+      align-items: stretch;
+    }
+
+    .account-card {
+      background: #fff;
+      border: 1px solid #e9e5dc;
+      border-radius: 14px;
+      padding: 35px;
+      box-shadow: 0 10px 35px rgba(0,0,0,0.04);
+    }
+
+    .account-card h2 {
+      font-family: "Playfair Display", serif;
+      color: #183d32;
+      font-size: 27px;
+      margin-bottom: 12px;
+    }
+
+    .account-card > p {
+      color: #777;
+      font-size: 14px;
+      line-height: 1.7;
+      margin-bottom: 25px;
+    }
+
+    .account-form label {
+      display: block;
+      color: #333;
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 8px;
+    }
+
+    .account-form input {
+      width: 100%;
+      padding: 14px;
+      margin-bottom: 20px;
+      border: 1px solid #ddd8ce;
+      border-radius: 7px;
+      font-family: inherit;
+      font-size: 14px;
+      box-sizing: border-box;
+    }
+
+    .account-form input:focus {
+      outline: 2px solid #b08a49;
+      border-color: transparent;
+    }
+
+    .account-form button {
+      width: 100%;
+      padding: 15px;
+      background: #183d32;
+      color: white;
+      border: none;
+      border-radius: 7px;
+      font-family: inherit;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .account-form button:hover {
+      background: #b08a49;
+    }
+
+    .account-benefits {
+      background: #f4f2eb;
+      border-radius: 14px;
+      padding: 35px;
+    }
+
+    .account-benefits h2 {
+      font-family: "Playfair Display", serif;
+      color: #183d32;
+      font-size: 27px;
+      margin-bottom: 20px;
+    }
+
+    .benefit-item {
+      display: flex;
+      gap: 15px;
+      margin-bottom: 23px;
+      align-items: flex-start;
+    }
+
+    .benefit-icon {
+      font-size: 23px;
+    }
+
+    .benefit-item h3 {
+      color: #183d32;
+      font-size: 15px;
+      margin-bottom: 5px;
+    }
+
+    .benefit-item p {
+      color: #777;
+      font-size: 13px;
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    .account-notice {
+      margin-top: 35px;
+      padding: 18px;
+      background: #fff8e9;
+      border-left: 4px solid #b08a49;
+      color: #6c5732;
+      font-size: 13px;
+      line-height: 1.7;
+      border-radius: 5px;
+    }
+
+    @media(max-width: 700px) {
+      .account-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .account-heading h1 {
+        font-size: 33px;
+      }
+
+      .account-card,
+      .account-benefits {
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="announcement-bar">SHOP • CARE • LOVE — WELCOME TO PAWORA</div>
+
+<header class="site-header">
+  <a href="index.html" class="logo">
+    <img src="images/pawora-logo.webp" alt="PAWORA">
+  </a>
+
+  <button class="menu-toggle" id="menu-toggle">☰</button>
+
+  <nav id="navigation">
+    <a href="index.html">Home</a>
+    <a href="index.html#dogs">Dogs</a>
+    <a href="index.html#cats">Cats</a>
+    <a href="about.html">Our Story</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main class="account-page">
+
+  <div class="account-heading">
+    <p>YOUR PAWORA EXPERIENCE</p>
+    <h1>Welcome Back</h1>
+    <span>Everything your pet loves, all in one place.</span>
+  </div>
+
+  <div class="account-layout">
+
+    <section class="account-card">
+      <h2>Sign In</h2>
+      <p>Welcome back! Enter your details to access your customer account.</p>
+
+      <form class="account-form" id="demo-login-form">
+        <label for="login-email">Email Address</label>
+        <input type="email" id="login-email" placeholder="you@example.com" required>
+
+        <label for="login-password">Password</label>
+        <input type="password" id="login-password" placeholder="Enter your password" required>
+
+        <button type="submit">Sign In</button>
+      </form>
+    </section>
+
+    <section class="account-card">
+      <h2>Create Account</h2>
+      <p>Join the PAWORA community and enjoy a personalised shopping experience.</p>
+
+      <form class="account-form" id="demo-register-form">
+        <label for="register-name">Full Name</label>
+        <input type="text" id="register-name" placeholder="Your full name" required>
+
+        <label for="register-email">Email Address</label>
+        <input type="email" id="register-email" placeholder="you@example.com" required>
+
+        <label for="register-password">Create Password</label>
+        <input type="password" id="register-password" placeholder="Create a password" minlength="6" required>
+
+        <button type="submit">Create Account</button>
+      </form>
+    </section>
+
+  </div>
+
+  <section class="account-benefits" style="margin-top:35px;">
+    <h2>Your PAWORA Benefits</h2>
+
+    <div class="benefit-item">
+      <span class="benefit-icon">♡</span>
+      <div>
+        <h3>Personalised Experience</h3>
+        <p>Discover products and accessories for your favourite companions.</p>
+      </div>
+    </div>
+
+    <div class="benefit-item">
+      <span class="benefit-icon">🛍️</span>
+      <div>
+        <h3>Shopping Made Easy</h3>
+        <p>Enjoy a convenient shopping experience across our dog and cat collections.</p>
+      </div>
+    </div>
+
+    <div class="benefit-item">
+      <span class="benefit-icon">🐾</span>
+      <div>
+        <h3>One Happy Community</h3>
+        <p>Be part of a lifestyle brand built around the love we share with our pets.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="account-notice">
+    <strong>Demonstration Notice:</strong> This login and registration page is a visual prototype. It does not create real accounts, store passwords or authenticate customers. Do not enter real passwords or sensitive personal information.
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <p>© 2026 PAWORA. All rights reserved.</p>
+  <div>
+    <a href="shipping.html">Shipping</a>
+    <a href="returns.html">Returns</a>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script>
+  document.getElementById("demo-login-form").addEventListener("submit", function(event) {
+    event.preventDefault();
+    alert("Welcome to PAWORA! This is a demonstration login. No account authentication is connected.");
+  });
+
+  document.getElementById("demo-register-form").addEventListener("submit", function(event) {
+    event.preventDefault();
+    alert("Thank you for joining PAWORA! Account registration is currently a demonstration feature.");
+  });
+</script>
+
+</body>
+</html>

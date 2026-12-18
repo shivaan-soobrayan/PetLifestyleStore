@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shipping & Delivery | PAWORA</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .shipping-container {
+      max-width: 1050px;
+      margin: auto;
+    }
+
+    .shipping-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      margin: 35px 0;
+    }
+
+    .shipping-card {
+      background: var(--cream);
+      padding: 30px;
+      text-align: center;
+    }
+
+    .shipping-card span {
+      font-size: 32px;
+      color: var(--gold);
+    }
+
+    .shipping-card h3 {
+      font-family: 'Playfair Display', serif;
+      color: var(--green);
+      margin: 12px 0;
+      font-size: 21px;
+    }
+
+    .shipping-card p {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .shipping-policy {
+      margin-top: 45px;
+    }
+
+    .shipping-policy h2 {
+      color: var(--green);
+      font-family: 'Playfair Display', serif;
+      margin: 25px 0 10px;
+    }
+
+    .shipping-policy p,
+    .shipping-policy li {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 12px;
+    }
+
+    @media(max-width: 700px) {
+      .shipping-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="announcement-bar">
+  SHOP • CARE • LOVE — EVERY LITTLE DETAIL MATTERS
+</div>
+
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <img src="images/pawora-logo.webp" alt="PAWORA">
+    </a>
+
+    <nav id="navigation">
+      <a href="index.html">Home</a>
+      <a href="index.html#shop">Shop</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button id="menu-toggle" aria-label="Open menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<section class="page-banner">
+  <p class="eyebrow">DELIVERY INFORMATION</p>
+  <h1>Shipping & Delivery</h1>
+  <p>Getting your favourite pet essentials to your door.</p>
+</section>
+
+<section class="section">
+  <div class="shipping-container">
+
+    <div class="section-heading">
+      <h2>Delivery Made Simple.</h2>
+      <p>We're working towards a convenient and reliable delivery experience for every PAWORA customer.</p>
+    </div>
+
+    <div class="shipping-grid">
+      <div class="shipping-card">
+        <span>📦</span>
+        <h3>Order Processing</h3>
+        <p>Orders will be prepared and processed once payment and stock availability are confirmed.</p>
+      </div>
+
+      <div class="shipping-card">
+        <span>🚚</span>
+        <h3>Reliable Delivery</h3>
+        <p>Courier and delivery arrangements will be confirmed before the official store launch.</p>
+      </div>
+
+      <div class="shipping-card">
+        <span>♡</span>
+        <h3>Customer Support</h3>
+        <p>Our support team will assist with delivery enquiries and order-related questions.</p>
+      </div>
+    </div>
+
+    <div class="shipping-policy">
+      <h2>Delivery Areas</h2>
+      <p>
+        Available delivery locations and service areas will be announced
+        once PAWORA's courier arrangements have been finalised.
+      </p>
+
+      <h2>Shipping Costs</h2>
+      <p>
+        Shipping charges have not yet been confirmed. Any applicable
+        delivery fees will be displayed before a real order is placed.
+      </p>
+
+      <h2>Order Tracking</h2>
+      <p>
+        Order tracking arrangements will be introduced when the store's
+        fulfilment and courier systems are operational.
+      </p>
+
+      <h2>Delivery Delays</h2>
+      <p>
+        Delivery estimates, where offered, may be affected by courier
+        operations, weather, public holidays and other circumstances.
+      </p>
+
+      <h2>Incorrect Delivery Information</h2>
+      <p>
+        Customers should ensure that their delivery details are accurate
+        when placing an order. Please contact customer support if you
+        need assistance.
+      </p>
+
+      <h2>Questions About Shipping?</h2>
+      <p>
+        Contact our team for assistance with delivery-related enquiries.
+      </p>
+
+      <a href="contact.html" class="btn">CONTACT PAWORA</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="newsletter">
+  <h2>Your Pet's Next Favourite Thing Awaits.</h2>
+  <p>Explore our growing collection of pet essentials.</p>
+  <a href="index.html#shop" class="btn">SHOP NOW</a>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <img src="images/pawora-logo.webp" alt="PAWORA" class="footer-logo">
+      <p>SHOP • CARE • LOVE</p>
+      <p>Thoughtfully chosen essentials for pets and the people who love them.</p>
+    </div>
+
+    <div>
+      <h3>Explore</h3>
+      <a href="index.html">Home</a>
+      <a href="index.html#shop">Shop All</a>
+      <a href="about.html">About Us</a>
+    </div>
+
+    <div>
+      <h3>Help</h3>
+      <a href="contact.html">Contact</a>
+      <a href="faq.html">FAQ</a>
+      <a href="shipping.html">Shipping</a>
+      <a href="returns.html">Returns</a>
+    </div>
+
+    <div>
+      <h3>Information</h3>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms & Conditions</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 PAWORA. All rights reserved. SHOP • CARE • LOVE
+  </div>
+</footer>
+
+<script>
+document.getElementById("menu-toggle")?.addEventListener("click", () => {
+  document.getElementById("navigation")?.classList.toggle("open");
+});
+</script>
+
+</body>
+</html>

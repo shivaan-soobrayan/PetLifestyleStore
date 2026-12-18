@@ -1,0 +1,239 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FAQ | PAWORA</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .faq-container {
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+      padding: 22px 0;
+    }
+
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      text-align: left;
+      color: var(--green);
+      font-size: 16px;
+      font-weight: 700;
+      gap: 20px;
+    }
+
+    .faq-question span {
+      font-size: 23px;
+      color: var(--gold);
+    }
+
+    .faq-answer {
+      display: none;
+      color: var(--muted);
+      font-size: 14px;
+      padding-top: 15px;
+    }
+
+    .faq-item.active .faq-answer {
+      display: block;
+    }
+
+    .faq-item.active .faq-question span {
+      transform: rotate(45deg);
+    }
+  </style>
+</head>
+<body>
+
+<div class="announcement-bar">
+  SHOP • CARE • LOVE — WE'RE HERE TO HELP
+</div>
+
+<header>
+  <div class="header-inner">
+    <a href="index.html" class="logo">
+      <img src="images/pawora-logo.webp" alt="PAWORA">
+    </a>
+
+    <nav id="navigation">
+      <a href="index.html">Home</a>
+      <a href="index.html#shop">Shop</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button id="menu-toggle" aria-label="Open menu">☰</button>
+    </div>
+  </div>
+</header>
+
+<section class="page-banner">
+  <p class="eyebrow">CUSTOMER SUPPORT</p>
+  <h1>Frequently Asked Questions</h1>
+  <p>Everything you need to know about shopping with PAWORA.</p>
+</section>
+
+<section class="section">
+  <div class="faq-container">
+
+    <div class="faq-item">
+      <button class="faq-question">
+        What is PAWORA?
+        <span>+</span>
+      </button>
+      <div class="faq-answer">
+        PAWORA is a pet lifestyle store focused on thoughtfully chosen
+        accessories and essentials for dogs and cats.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        What products do you offer?
+        <span>+</span>
+      </button>
+      <div class="faq-answer">
+        Our collection includes pet accessories, toys, feeding products,
+        travel essentials and comfort products.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        How do I place an order?
+        <span>+</span>
+      </button>
+      <div class="faq-answer">
+        Browse the collection, add your favourite products to your basket
+        and proceed to checkout. The current website is a demonstration
+        and does not process real orders.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        Do you deliver across South Africa?
+        <span>+</span>
+      </button>
+      <div class="faq-answer">
+        Delivery options and service areas will be confirmed when the
+        store's fulfilment arrangements are finalised.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        What payment methods do you accept?
+        <span>+</span>
+      </button>
+      <div class="faq-answer">
+        Payment methods have not yet been activated. The current checkout
+        is for demonstration purposes only.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        Can I return or exchange a product?
+        <span>+</span>
+      </button>
+      <div class="faq-answer">
+        Our final returns and exchange policy will be published before
+        the store officially launches. Please contact customer support
+        for assistance.
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        How can I contact PAWORA?
+        <span>+</span>
+      </button>
+      <div class="faq-answer">
+        Visit our Contact page and complete the enquiry form.
+        The current form is a demonstration and does not send messages.
+        <br><br>
+        <a href="contact.html" class="btn">CONTACT US</a>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">
+        Are the products and prices real?
+        <span>+</span>
+      </button>
+      <div class="faq-answer">
+        The products and prices currently displayed are sample catalogue
+        content created to demonstrate the website. Final product details
+        and pricing must be confirmed before launch.
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="newsletter">
+  <h2>Still Have Questions?</h2>
+  <p>We're always happy to help.</p>
+  <a href="contact.html" class="btn">GET IN TOUCH</a>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <img src="images/pawora-logo.webp" alt="PAWORA" class="footer-logo">
+      <p>SHOP • CARE • LOVE</p>
+      <p>Thoughtfully chosen essentials for pets and the people who love them.</p>
+    </div>
+
+    <div>
+      <h3>Explore</h3>
+      <a href="index.html">Home</a>
+      <a href="index.html#shop">Shop All</a>
+      <a href="about.html">About Us</a>
+    </div>
+
+    <div>
+      <h3>Help</h3>
+      <a href="contact.html">Contact</a>
+      <a href="faq.html">FAQ</a>
+      <a href="shipping.html">Shipping</a>
+      <a href="returns.html">Returns</a>
+    </div>
+
+    <div>
+      <h3>Information</h3>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms & Conditions</a>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    © 2026 PAWORA. All rights reserved. SHOP • CARE • LOVE
+  </div>
+</footer>
+
+<script>
+document.getElementById("menu-toggle")?.addEventListener("click", () => {
+  document.getElementById("navigation")?.classList.toggle("open");
+});
+
+document.querySelectorAll(".faq-question").forEach(button => {
+  button.addEventListener("click", () => {
+    button.parentElement.classList.toggle("active");
+  });
+});
+</script>
+
+</body>
+</html>

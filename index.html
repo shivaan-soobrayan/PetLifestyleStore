@@ -1,0 +1,535 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="PAWORA - Premium pet accessories, lifestyle essentials and everyday comforts for dogs and cats.">
+
+    <title>PAWORA | Shop • Care • Love</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ANNOUNCEMENT BAR -->
+    <div class="announcement-bar">
+        <p>SHOP • CARE • LOVE — Because every paw deserves something special.</p>
+    </div>
+
+    <!-- HEADER -->
+    <header class="header" id="home">
+
+        <a href="index.html" class="logo">
+            <img src="images/pawora-logo.webp" alt="PAWORA - Shop, Care, Love">
+        </a>
+
+        <nav class="navigation" id="navigation">
+            <a href="index.html">Home</a>
+            <a href="#shop">Shop All</a>
+            <a href="#dogs">Dog Accessories</a>
+            <a href="#cats">Cat Accessories</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+
+            <button class="icon-button" id="search-toggle" aria-label="Search">
+                ⌕
+            </button>
+
+            <button class="icon-button" id="account-button" aria-label="Account">
+                ♙
+            </button>
+
+            <button class="cart-button" id="cart-button">
+                Bag (<span id="cart-count">0</span>)
+            </button>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Open menu">
+                ☰
+            </button>
+
+        </div>
+    </header>
+
+    <!-- SEARCH -->
+    <div class="search-panel" id="search-panel">
+        <input
+            type="search"
+            id="search-input"
+            placeholder="What are you looking for?">
+
+        <button id="search-button">Search</button>
+    </div>
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+
+            <div class="hero-content">
+
+                <span class="eyebrow">WELCOME TO PAWORA</span>
+
+                <h1>
+                    Better living for your
+                    <em>best friend.</em>
+                </h1>
+
+                <p>
+                    Discover thoughtfully selected accessories,
+                    playful essentials and everyday comforts
+                    for the pets who make life better.
+                </p>
+
+                <a href="#shop" class="primary-button">
+                    SHOP THE COLLECTION →
+                </a>
+
+                <div class="hero-note">
+                    SHOP • CARE • LOVE
+                </div>
+
+            </div>
+
+            <div class="hero-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?w=1200"
+                    alt="Happy dog enjoying life">
+
+                <div class="image-label">
+                    Made for paws. Chosen with love.
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- SHOP BY CATEGORY -->
+        <section class="categories section-padding">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="eyebrow">EXPLORE PAWORA</span>
+                    <h2>Find their <em>favourite.</em></h2>
+                </div>
+
+                <a href="#shop" class="text-link">
+                    View all products →
+                </a>
+
+            </div>
+
+            <div class="category-grid">
+
+                <a href="#dogs" class="category-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=700"
+                        alt="Dog accessories">
+
+                    <div class="category-overlay">
+                        <span>01 / FOR YOUR COMPANION</span>
+                        <h3>Dog Accessories</h3>
+                        <span>Explore collection →</span>
+                    </div>
+
+                </a>
+
+                <a href="#cats" class="category-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=700"
+                        alt="Cat accessories">
+
+                    <div class="category-overlay">
+                        <span>02 / FOR YOUR LITTLE LION</span>
+                        <h3>Cat Accessories</h3>
+                        <span>Explore collection →</span>
+                    </div>
+
+                </a>
+
+                <a href="#shop" class="category-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1535294435445-d7249524ef2e?w=700"
+                        alt="Pet toys">
+
+                    <div class="category-overlay">
+                        <span>03 / LET THE FUN BEGIN</span>
+                        <h3>Pet Toys</h3>
+                        <span>Explore collection →</span>
+                    </div>
+
+                </a>
+
+                <a href="#shop" class="category-card">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1476231682828-37e571bc172f?w=700"
+                        alt="Pet travel">
+
+                    <div class="category-overlay">
+                        <span>04 / EVERY ADVENTURE</span>
+                        <h3>Pet Travel</h3>
+                        <span>Explore collection →</span>
+                    </div>
+
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- FEATURED PRODUCTS -->
+        <section class="products-section section-padding" id="shop">
+
+            <div class="section-heading">
+
+                <div>
+                    <span class="eyebrow">THE PAWORA COLLECTION</span>
+                    <h2>Made for <em>every paw.</em></h2>
+                </div>
+
+                <span class="text-link">Discover something special</span>
+
+            </div>
+
+            <!-- FILTERS -->
+            <div class="product-toolbar">
+
+                <input
+                    type="search"
+                    id="product-search"
+                    placeholder="Search products...">
+
+                <select id="category-filter">
+                    <option value="all">All Categories</option>
+                    <option value="dog">Dogs</option>
+                    <option value="cat">Cats</option>
+                    <option value="toy">Pet Toys</option>
+                    <option value="travel">Pet Travel</option>
+                </select>
+
+                <select id="sort-products">
+                    <option value="featured">Featured</option>
+                    <option value="low">Price: Low to High</option>
+                    <option value="high">Price: High to Low</option>
+                    <option value="name">Name: A to Z</option>
+                </select>
+
+            </div>
+
+            <!-- PRODUCTS GENERATED BY JAVASCRIPT -->
+            <div class="product-grid" id="product-grid">
+            </div>
+
+        </section>
+
+        <!-- DOG COLLECTION -->
+        <section class="collection-banner" id="dogs">
+
+            <div class="collection-content">
+                <span class="eyebrow">FOR THE GOODEST BOYS & GIRLS</span>
+                <h2>Everything your dog <em>deserves.</em></h2>
+                <p>
+                    From everyday essentials to exciting adventures,
+                    discover accessories made for your best friend.
+                </p>
+                <a href="#shop" class="primary-button">
+                    SHOP DOG ACCESSORIES →
+                </a>
+            </div>
+
+        </section>
+
+        <!-- CAT COLLECTION -->
+        <section class="collection-banner cat-banner" id="cats">
+
+            <div class="collection-content">
+                <span class="eyebrow">FOR THE LITTLE LIONS</span>
+                <h2>A little more <em>purrfection.</em></h2>
+                <p>
+                    Comfort, entertainment and thoughtful essentials
+                    for the cats who rule your home.
+                </p>
+                <a href="#shop" class="primary-button">
+                    SHOP CAT ACCESSORIES →
+                </a>
+            </div>
+
+        </section>
+
+        <!-- BRAND STORY -->
+        <section class="story-section section-padding" id="about">
+
+            <div class="story-image">
+
+                <img
+                    src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?w=1000"
+                    alt="Dog spending quality time with its owner">
+
+            </div>
+
+            <div class="story-content">
+
+                <span class="eyebrow">THE STORY BEHIND PAWORA</span>
+
+                <h2>Because they're <em>family.</em></h2>
+
+                <p>
+                    The best moments in life often come with four paws,
+                    a wagging tail or a gentle purr.
+                </p>
+
+                <p>
+                    At PAWORA, we believe our pets deserve the very best.
+                    We're building a collection of thoughtfully selected
+                    accessories designed to make their everyday lives
+                    more comfortable, exciting and full of joy.
+                </p>
+
+                <a href="about.html" class="primary-button">
+                    DISCOVER OUR STORY →
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- WHY PAWORA -->
+        <section class="benefits section-padding">
+
+            <div class="section-heading centered">
+
+                <span class="eyebrow">THE PAWORA PROMISE</span>
+                <h2>Little things. <em>Big love.</em></h2>
+
+            </div>
+
+            <div class="benefit-grid">
+
+                <div class="benefit-card">
+                    <span class="benefit-icon">♡</span>
+                    <h3>Thoughtfully Selected</h3>
+                    <p>
+                        Accessories chosen with comfort,
+                        quality and happiness in mind.
+                    </p>
+                </div>
+
+                <div class="benefit-card">
+                    <span class="benefit-icon">✧</span>
+                    <h3>Easy Shopping</h3>
+                    <p>
+                        A simple shopping experience
+                        from browsing to checkout.
+                    </p>
+                </div>
+
+                <div class="benefit-card">
+                    <span class="benefit-icon">⌑</span>
+                    <h3>Secure Shopping</h3>
+                    <p>
+                        A checkout experience designed
+                        with customer confidence in mind.
+                    </p>
+                </div>
+
+                <div class="benefit-card">
+                    <span class="benefit-icon">♡</span>
+                    <h3>Customer Care</h3>
+                    <p>
+                        Helpful customer service because
+                        every pet and owner matters.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- NEWSLETTER -->
+        <section class="newsletter-section">
+
+            <span class="eyebrow">THE PAWORA FAMILY</span>
+
+            <h2>A little love in <em>your inbox.</em></h2>
+
+            <p>
+                Discover new arrivals, special offers
+                and everything happening at PAWORA.
+            </p>
+
+            <form id="newsletter-form">
+
+                <input
+                    type="email"
+                    id="newsletter-email"
+                    placeholder="Enter your email address"
+                    required>
+
+                <button type="submit">
+                    JOIN THE FAMILY →
+                </button>
+
+            </form>
+
+            <small>No spam. Just the good stuff.</small>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-main">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="logo">
+                    <img src="images/pawora-logo.webp" alt="PAWORA Logo">
+                </a>
+
+                <p>
+                    SHOP • CARE • LOVE
+                </p>
+
+                <p>
+                    Thoughtful essentials for the ones
+                    who make life better.
+                </p>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h4>EXPLORE</h4>
+
+                <a href="#shop">Shop All</a>
+                <a href="#dogs">Dog Accessories</a>
+                <a href="#cats">Cat Accessories</a>
+                <a href="about.html">About Us</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h4>HELP & SUPPORT</h4>
+
+                <a href="contact.html">Contact Us</a>
+                <a href="faq.html">FAQ</a>
+                <a href="shipping.html">Shipping Policy</a>
+                <a href="returns.html">Returns & Refunds</a>
+
+            </div>
+
+            <div class="footer-column">
+
+                <h4>INFORMATION</h4>
+
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="terms.html">Terms & Conditions</a>
+                <a href="account.html">My Account</a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>© 2026 PAWORA. All rights reserved.</p>
+            <p>SHOP • CARE • LOVE ♡</p>
+
+        </div>
+
+    </footer>
+
+    <!-- CART BACKDROP -->
+    <div class="drawer-backdrop" id="drawer-backdrop"></div>
+
+    <!-- SHOPPING CART -->
+    <aside class="cart-drawer" id="cart-drawer">
+
+        <div class="drawer-heading">
+
+            <h2>Your Shopping Bag</h2>
+
+            <button id="close-cart" aria-label="Close cart">
+                ✕
+            </button>
+
+        </div>
+
+        <div id="cart-items"></div>
+
+        <div class="cart-summary">
+
+            <div class="cart-total">
+                <span>Subtotal</span>
+                <strong id="cart-total">R0.00</strong>
+            </div>
+
+            <button class="primary-button checkout-button" id="checkout-button">
+                PROCEED TO CHECKOUT →
+            </button>
+
+            <p>Demo checkout. No real payments will be processed.</p>
+
+        </div>
+
+    </aside>
+
+    <!-- ACCOUNT MODAL -->
+    <div class="modal-backdrop" id="account-modal">
+
+        <div class="account-modal">
+
+            <button class="modal-close" id="close-account">
+                ✕
+            </button>
+
+            <span class="eyebrow">WELCOME TO PAWORA</span>
+
+            <h2>Your Account</h2>
+
+            <p>
+                Sign in or create an account
+                to enjoy a more personal experience.
+            </p>
+
+            <input type="email" placeholder="Email address">
+
+            <input type="password" placeholder="Password">
+
+            <button class="primary-button" id="login-button">
+                SIGN IN
+            </button>
+
+            <p class="demo-note">
+                Demonstration account interface.
+                Authentication is not connected.
+            </p>
+
+        </div>
+
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
